@@ -8,6 +8,8 @@
 MPOptim = MPOptim or {}
 MPOptim.Config = MPOptim.Config or {}
 MPOptim.Config.Current = MPOptim.Config.Current or {}
+-- Enable the A-Life add-on notices once the add-on is ready for release.
+MPOptim.Config.ALIFE_ADDON_ALERTS_ENABLED = false
 MPOptim.Version = "1.4.3"
 
 -- Default Configuration Table (Philosophy: High performance impact with ZERO/low visual gameplay degradation by default)
